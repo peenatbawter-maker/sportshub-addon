@@ -2,8 +2,7 @@ name = "sportshub-addon"
 main = "src/worker.js"
 compatibility_date = "2026-11-23"
 workers_dev = true
-
-[[rules]]
+--keep-vars[[rules]]
 type = "Data"
 globs = ["**/*.ttf"]
 fallthrough = true
